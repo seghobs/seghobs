@@ -1,4 +1,4 @@
-![seghobs · Web, ses ve görüntü işleme · Python, TypeScript, JavaScript](./cover.svg)
+![seghobs · Web, ses ve görüntü işleme · Python, TypeScript, JavaScript](./orbit.svg)
 
 [![Tempo Studio — Perdeyi koru, tempoyu değiştir.](./song-slowed.svg)](https://github.com/seghobs/song-slowed)
 
